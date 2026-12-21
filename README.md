@@ -36,20 +36,20 @@ This application allows anyone to securely open, view, annotate, and sign PDF do
 Follow these steps to run the application on your local machine:
 
 ### 1. Prerequisites
-Ensure you have **Node.js** (version 18+) installed. 
+Ensure you have **Node.js** `>=26.12.1 <27` and **pnpm** `12.15.0` installed (run `corepack enable` to set up pnpm).
 
 ### 2. Installation
 Clone the repository, navigate into the project directory, and install the dependencies:
 
 ```bash
-git clone https://github.com/your-username/pdf-editor.git
+git clone https://github.com/humamalamin/pdf-editor.git
 cd pdf-editor
-npm install
+pnpm install
 ```
 
 ### 3. Run the Development Server
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
