@@ -62,5 +62,13 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 4. **Sign (Image):** Click **Sign (Image)** and select your digital signature from your local drive. This image will also become draggable and resizable.
 5. **Download:** Click **Download** to merge all the annotations exactly where you placed them into a single PDF download. 
 
+## ☕ Support This Project
+
+If this project is useful to you, you can support its development through Trakteer:
+
+[![Support on Trakteer](https://img.shields.io/badge/Support%20on-Trakteer-red?style=for-the-badge)](https://trakteer.id/humamalamin)
+
+Starring the repo ⭐, reporting bugs, and opening pull requests are just as appreciated!
+
 ## ⚖️ License
 This project is open-source and available under the [MIT License](LICENSE). 
